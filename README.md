@@ -1,7 +1,11 @@
 Utiliza la aplicación "Lunar IPS" para aplicar el parche a la rom:
 
 Super Fighter III (Unl) [!].nes
+
 File SHA-1: 97B5CD6586B927EF7200BBF407CBF836FB78146E
+
 File CRC32: 719055F9
+
 ROM SHA-1: E05B0FCA7EA2F6433FA06DD204F7265417B91BBE
+
 ROM CRC32: 36ECDE11
